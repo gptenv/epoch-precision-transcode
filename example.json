@@ -1,0 +1,38 @@
+{
+  "request": {
+    "source": "ns",
+    "target": "us",
+    "rounding": "floor",
+    "timestamps": [
+      "1501",
+      "-1501",
+      "22000",
+      "-1"
+    ]
+  },
+  "result": {
+    "converted": [
+      {
+        "source": "1501",
+        "target": "1",
+        "remainder_ns": "501"
+      },
+      {
+        "source": "-1501",
+        "target": "-2",
+        "remainder_ns": "499"
+      },
+      {
+        "source": "22000",
+        "target": "22",
+        "remainder_ns": "0"
+      },
+      {
+        "source": "-1",
+        "target": "-1",
+        "remainder_ns": "999"
+      }
+    ],
+    "lost_precision": 3
+  }
+}

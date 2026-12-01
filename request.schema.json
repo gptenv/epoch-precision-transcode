@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "source": {
+      "type": "string",
+      "enum": [
+        "s",
+        "ms",
+        "us",
+        "ns"
+      ]
+    },
+    "target": {
+      "type": "string",
+      "enum": [
+        "s",
+        "ms",
+        "us",
+        "ns"
+      ]
+    },
+    "rounding": {
+      "type": "string",
+      "enum": [
+        "toward_zero",
+        "floor",
+        "ceil",
+        "reject"
+      ]
+    },
+    "timestamps": {
+      "minItems": 1,
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]{0,23})$"
+      }
+    }
+  },
+  "required": [
+    "source",
+    "target",
+    "rounding",
+    "timestamps"
+  ],
+  "additionalProperties": false
+}
